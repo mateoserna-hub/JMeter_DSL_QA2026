@@ -1,0 +1,28 @@
+{
+  "mappings": [
+    {
+      "name": "GET /api/orders (autorizado)",
+      "priority": 1,
+      "request": {
+        "method": "GET",
+        "urlPath": "/api/orders",
+        "headers": { "Authorization": { "matches": "Bearer (?!\\$\\{).+" } }
+      },
+      "response": {
+        "status": 200,
+        "headers": { "Content-Type": "application/json" },
+        "jsonBody": { "orders": [ { "id": "order-1", "status": "CONFIRMED" } ] }
+      }
+    },
+    {
+      "name": "GET /api/orders (sin token)",
+      "priority": 5,
+      "request": { "method": "GET", "urlPath": "/api/orders" },
+      "response": {
+        "status": 401,
+        "headers": { "Content-Type": "application/json" },
+        "jsonBody": { "error": "Falta Authorization: Bearer <token>" }
+      }
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+# Stub WireMock en http://localhost:8089 (modalidad principal).
+# No usar a la vez que `mvn test -Pstub`: ambos ocupan el puerto 8089.
+services:
+  stub:
+    image: wiremock/wiremock:3.9.1
+    ports:
+      - "8089:8080"
+    volumes:
+      - ./stub:/home/wiremock:ro
+    command: ["--verbose"]

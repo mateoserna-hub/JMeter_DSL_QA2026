@@ -1,0 +1,74 @@
+{
+  "mappings": [
+    {
+      "name": "POST /api/cart (autorizado, SKU del CSV)",
+      "priority": 1,
+      "request": {
+        "method": "POST",
+        "urlPath": "/api/cart",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer (?!\\$\\{).+"
+          }
+        },
+        "bodyPatterns": [
+          {
+            "matchesJsonPath": {
+              "expression": "$.sku",
+              "matches": "(SKU-1001|SKU-1002|SKU-1003|SKU-1004|SKU-1005|SKU-1006|SKU-1007|SKU-1008|SKU-1009|SKU-1010|SKU-1011|SKU-1012|SKU-1013|SKU-1014|SKU-1015|SKU-1016|SKU-1017|SKU-1018|SKU-1019|SKU-1020)"
+            }
+          }
+        ]
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "jsonBody": {
+          "cartId": "cart-1",
+          "items": 1
+        }
+      }
+    },
+    {
+      "name": "POST /api/cart (autorizado, SKU inválido)",
+      "priority": 3,
+      "request": {
+        "method": "POST",
+        "urlPath": "/api/cart",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer (?!\\$\\{).+"
+          }
+        }
+      },
+      "response": {
+        "status": 400,
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "jsonBody": {
+          "error": "SKU fuera de users.csv"
+        }
+      }
+    },
+    {
+      "name": "POST /api/cart (sin token)",
+      "priority": 5,
+      "request": {
+        "method": "POST",
+        "urlPath": "/api/cart"
+      },
+      "response": {
+        "status": 401,
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "jsonBody": {
+          "error": "Falta Authorization: Bearer <token>"
+        }
+      }
+    }
+  ]
+}

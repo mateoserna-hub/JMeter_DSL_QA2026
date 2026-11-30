@@ -1,0 +1,28 @@
+{
+  "mappings": [
+    {
+      "name": "POST /api/checkout (autorizado)",
+      "priority": 1,
+      "request": {
+        "method": "POST",
+        "urlPath": "/api/checkout",
+        "headers": { "Authorization": { "matches": "Bearer (?!\\$\\{).+" } }
+      },
+      "response": {
+        "status": 201,
+        "headers": { "Content-Type": "application/json" },
+        "jsonBody": { "orderId": "order-1", "status": "CONFIRMED" }
+      }
+    },
+    {
+      "name": "POST /api/checkout (sin token)",
+      "priority": 5,
+      "request": { "method": "POST", "urlPath": "/api/checkout" },
+      "response": {
+        "status": 401,
+        "headers": { "Content-Type": "application/json" },
+        "jsonBody": { "error": "Falta Authorization: Bearer <token>" }
+      }
+    }
+  ]
+}

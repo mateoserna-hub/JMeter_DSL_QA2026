@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+
+  <groupId>com.equipo.perf</groupId>
+  <artifactId>perf-arquetipo</artifactId>
+  <version>0.1.0-SNAPSHOT</version>
+  <packaging>jar</packaging>
+  <name>perf-arquetipo</name>
+  <description>Arquetipo de pruebas de performance con JMeter DSL</description>
+
+  <properties>
+    <maven.compiler.release>17</maven.compiler.release>
+    <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    <jmeter-dsl.version>2.3</jmeter-dsl.version>
+    <junit.version>5.10.2</junit.version>
+    <junit-platform.version>1.10.2</junit-platform.version>
+    <wiremock.version>3.9.1</wiremock.version>
+    <surefire.version>3.2.5</surefire.version>
+    <!-- Sin perfil -Pstub, el código y el servicio del stub embebido no se compilan ni se copian. -->
+    <stub.java.exclude>**/stub/**</stub.java.exclude>
+    <stub.resources.exclude>META-INF/services/**</stub.resources.exclude>
+  </properties>
+
+  <dependencies>
+    <dependency>
+      <groupId>us.abstracta.jmeter</groupId>
+      <artifactId>jmeter-java-dsl</artifactId>
+      <version>${jmeter-dsl.version}</version>
+      <scope>test</scope>
+    </dependency>
+    <dependency>
+      <groupId>org.junit.jupiter</groupId>
+      <artifactId>junit-jupiter</artifactId>
+      <version>${junit.version}</version>
+      <scope>test</scope>
+    </dependency>
+  </dependencies>
+
+  <build>
+    <testResources>
+      <testResource>
+        <directory>src/test/resources</directory>
+        <excludes>
+          <exclude>${stub.resources.exclude}</exclude>
+        </excludes>
+      </testResource>
+    </testResources>
+    <plugins>
+      <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-compiler-plugin</artifactId>
+        <version>3.13.0</version>
+        <configuration>
+          <release>17</release>
+          <testExcludes>
+            <testExclude>${stub.java.exclude}</testExclude>
+          </testExcludes>
+        </configuration>
+      </plugin>
+      <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-surefire-plugin</artifactId>
+        <version>${surefire.version}</version>
+      </plugin>
+    </plugins>
+  </build>
+
+  <profiles>
+    <profile>
+      <!-- Stub WireMock embebido: mvn test -Pstub. No usar junto con docker compose. -->
+      <id>stub</id>
+      <properties>
+        <stub.java.exclude>**/no-excluir-nada/**</stub.java.exclude>
+        <stub.resources.exclude>**/no-excluir-nada/**</stub.resources.exclude>
+      </properties>
+      <dependencies>
+        <dependency>
+          <groupId>org.wiremock</groupId>
+          <artifactId>wiremock-standalone</artifactId>
+          <version>${wiremock.version}</version>
+          <scope>test</scope>
+        </dependency>
+        <dependency>
+          <groupId>org.junit.platform</groupId>
+          <artifactId>junit-platform-launcher</artifactId>
+          <version>${junit-platform.version}</version>
+          <scope>test</scope>
+        </dependency>
+      </dependencies>
+    </profile>
+  </profiles>
+</project>
