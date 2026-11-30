@@ -1,0 +1,641 @@
+{
+  "mappings": [
+    {
+      "name": "POST /api/login (usuario01)",
+      "priority": 1,
+      "request": {
+        "method": "POST",
+        "urlPath": "/api/login",
+        "bodyPatterns": [
+          {
+            "matchesJsonPath": {
+              "expression": "$.user",
+              "equalTo": "usuario01"
+            }
+          },
+          {
+            "matchesJsonPath": {
+              "expression": "$.pass",
+              "equalTo": "clave-ficticia-01"
+            }
+          }
+        ]
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "jsonBody": {
+          "token": "stub-token-ficticio-123"
+        }
+      }
+    },
+    {
+      "name": "POST /api/login (usuario02)",
+      "priority": 1,
+      "request": {
+        "method": "POST",
+        "urlPath": "/api/login",
+        "bodyPatterns": [
+          {
+            "matchesJsonPath": {
+              "expression": "$.user",
+              "equalTo": "usuario02"
+            }
+          },
+          {
+            "matchesJsonPath": {
+              "expression": "$.pass",
+              "equalTo": "clave-ficticia-02"
+            }
+          }
+        ]
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "jsonBody": {
+          "token": "stub-token-ficticio-123"
+        }
+      }
+    },
+    {
+      "name": "POST /api/login (usuario03)",
+      "priority": 1,
+      "request": {
+        "method": "POST",
+        "urlPath": "/api/login",
+        "bodyPatterns": [
+          {
+            "matchesJsonPath": {
+              "expression": "$.user",
+              "equalTo": "usuario03"
+            }
+          },
+          {
+            "matchesJsonPath": {
+              "expression": "$.pass",
+              "equalTo": "clave-ficticia-03"
+            }
+          }
+        ]
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "jsonBody": {
+          "token": "stub-token-ficticio-123"
+        }
+      }
+    },
+    {
+      "name": "POST /api/login (usuario04)",
+      "priority": 1,
+      "request": {
+        "method": "POST",
+        "urlPath": "/api/login",
+        "bodyPatterns": [
+          {
+            "matchesJsonPath": {
+              "expression": "$.user",
+              "equalTo": "usuario04"
+            }
+          },
+          {
+            "matchesJsonPath": {
+              "expression": "$.pass",
+              "equalTo": "clave-ficticia-04"
+            }
+          }
+        ]
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "jsonBody": {
+          "token": "stub-token-ficticio-123"
+        }
+      }
+    },
+    {
+      "name": "POST /api/login (usuario05)",
+      "priority": 1,
+      "request": {
+        "method": "POST",
+        "urlPath": "/api/login",
+        "bodyPatterns": [
+          {
+            "matchesJsonPath": {
+              "expression": "$.user",
+              "equalTo": "usuario05"
+            }
+          },
+          {
+            "matchesJsonPath": {
+              "expression": "$.pass",
+              "equalTo": "clave-ficticia-05"
+            }
+          }
+        ]
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "jsonBody": {
+          "token": "stub-token-ficticio-123"
+        }
+      }
+    },
+    {
+      "name": "POST /api/login (usuario06)",
+      "priority": 1,
+      "request": {
+        "method": "POST",
+        "urlPath": "/api/login",
+        "bodyPatterns": [
+          {
+            "matchesJsonPath": {
+              "expression": "$.user",
+              "equalTo": "usuario06"
+            }
+          },
+          {
+            "matchesJsonPath": {
+              "expression": "$.pass",
+              "equalTo": "clave-ficticia-06"
+            }
+          }
+        ]
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "jsonBody": {
+          "token": "stub-token-ficticio-123"
+        }
+      }
+    },
+    {
+      "name": "POST /api/login (usuario07)",
+      "priority": 1,
+      "request": {
+        "method": "POST",
+        "urlPath": "/api/login",
+        "bodyPatterns": [
+          {
+            "matchesJsonPath": {
+              "expression": "$.user",
+              "equalTo": "usuario07"
+            }
+          },
+          {
+            "matchesJsonPath": {
+              "expression": "$.pass",
+              "equalTo": "clave-ficticia-07"
+            }
+          }
+        ]
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "jsonBody": {
+          "token": "stub-token-ficticio-123"
+        }
+      }
+    },
+    {
+      "name": "POST /api/login (usuario08)",
+      "priority": 1,
+      "request": {
+        "method": "POST",
+        "urlPath": "/api/login",
+        "bodyPatterns": [
+          {
+            "matchesJsonPath": {
+              "expression": "$.user",
+              "equalTo": "usuario08"
+            }
+          },
+          {
+            "matchesJsonPath": {
+              "expression": "$.pass",
+              "equalTo": "clave-ficticia-08"
+            }
+          }
+        ]
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "jsonBody": {
+          "token": "stub-token-ficticio-123"
+        }
+      }
+    },
+    {
+      "name": "POST /api/login (usuario09)",
+      "priority": 1,
+      "request": {
+        "method": "POST",
+        "urlPath": "/api/login",
+        "bodyPatterns": [
+          {
+            "matchesJsonPath": {
+              "expression": "$.user",
+              "equalTo": "usuario09"
+            }
+          },
+          {
+            "matchesJsonPath": {
+              "expression": "$.pass",
+              "equalTo": "clave-ficticia-09"
+            }
+          }
+        ]
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "jsonBody": {
+          "token": "stub-token-ficticio-123"
+        }
+      }
+    },
+    {
+      "name": "POST /api/login (usuario10)",
+      "priority": 1,
+      "request": {
+        "method": "POST",
+        "urlPath": "/api/login",
+        "bodyPatterns": [
+          {
+            "matchesJsonPath": {
+              "expression": "$.user",
+              "equalTo": "usuario10"
+            }
+          },
+          {
+            "matchesJsonPath": {
+              "expression": "$.pass",
+              "equalTo": "clave-ficticia-10"
+            }
+          }
+        ]
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "jsonBody": {
+          "token": "stub-token-ficticio-123"
+        }
+      }
+    },
+    {
+      "name": "POST /api/login (usuario11)",
+      "priority": 1,
+      "request": {
+        "method": "POST",
+        "urlPath": "/api/login",
+        "bodyPatterns": [
+          {
+            "matchesJsonPath": {
+              "expression": "$.user",
+              "equalTo": "usuario11"
+            }
+          },
+          {
+            "matchesJsonPath": {
+              "expression": "$.pass",
+              "equalTo": "clave-ficticia-11"
+            }
+          }
+        ]
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "jsonBody": {
+          "token": "stub-token-ficticio-123"
+        }
+      }
+    },
+    {
+      "name": "POST /api/login (usuario12)",
+      "priority": 1,
+      "request": {
+        "method": "POST",
+        "urlPath": "/api/login",
+        "bodyPatterns": [
+          {
+            "matchesJsonPath": {
+              "expression": "$.user",
+              "equalTo": "usuario12"
+            }
+          },
+          {
+            "matchesJsonPath": {
+              "expression": "$.pass",
+              "equalTo": "clave-ficticia-12"
+            }
+          }
+        ]
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "jsonBody": {
+          "token": "stub-token-ficticio-123"
+        }
+      }
+    },
+    {
+      "name": "POST /api/login (usuario13)",
+      "priority": 1,
+      "request": {
+        "method": "POST",
+        "urlPath": "/api/login",
+        "bodyPatterns": [
+          {
+            "matchesJsonPath": {
+              "expression": "$.user",
+              "equalTo": "usuario13"
+            }
+          },
+          {
+            "matchesJsonPath": {
+              "expression": "$.pass",
+              "equalTo": "clave-ficticia-13"
+            }
+          }
+        ]
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "jsonBody": {
+          "token": "stub-token-ficticio-123"
+        }
+      }
+    },
+    {
+      "name": "POST /api/login (usuario14)",
+      "priority": 1,
+      "request": {
+        "method": "POST",
+        "urlPath": "/api/login",
+        "bodyPatterns": [
+          {
+            "matchesJsonPath": {
+              "expression": "$.user",
+              "equalTo": "usuario14"
+            }
+          },
+          {
+            "matchesJsonPath": {
+              "expression": "$.pass",
+              "equalTo": "clave-ficticia-14"
+            }
+          }
+        ]
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "jsonBody": {
+          "token": "stub-token-ficticio-123"
+        }
+      }
+    },
+    {
+      "name": "POST /api/login (usuario15)",
+      "priority": 1,
+      "request": {
+        "method": "POST",
+        "urlPath": "/api/login",
+        "bodyPatterns": [
+          {
+            "matchesJsonPath": {
+              "expression": "$.user",
+              "equalTo": "usuario15"
+            }
+          },
+          {
+            "matchesJsonPath": {
+              "expression": "$.pass",
+              "equalTo": "clave-ficticia-15"
+            }
+          }
+        ]
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "jsonBody": {
+          "token": "stub-token-ficticio-123"
+        }
+      }
+    },
+    {
+      "name": "POST /api/login (usuario16)",
+      "priority": 1,
+      "request": {
+        "method": "POST",
+        "urlPath": "/api/login",
+        "bodyPatterns": [
+          {
+            "matchesJsonPath": {
+              "expression": "$.user",
+              "equalTo": "usuario16"
+            }
+          },
+          {
+            "matchesJsonPath": {
+              "expression": "$.pass",
+              "equalTo": "clave-ficticia-16"
+            }
+          }
+        ]
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "jsonBody": {
+          "token": "stub-token-ficticio-123"
+        }
+      }
+    },
+    {
+      "name": "POST /api/login (usuario17)",
+      "priority": 1,
+      "request": {
+        "method": "POST",
+        "urlPath": "/api/login",
+        "bodyPatterns": [
+          {
+            "matchesJsonPath": {
+              "expression": "$.user",
+              "equalTo": "usuario17"
+            }
+          },
+          {
+            "matchesJsonPath": {
+              "expression": "$.pass",
+              "equalTo": "clave-ficticia-17"
+            }
+          }
+        ]
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "jsonBody": {
+          "token": "stub-token-ficticio-123"
+        }
+      }
+    },
+    {
+      "name": "POST /api/login (usuario18)",
+      "priority": 1,
+      "request": {
+        "method": "POST",
+        "urlPath": "/api/login",
+        "bodyPatterns": [
+          {
+            "matchesJsonPath": {
+              "expression": "$.user",
+              "equalTo": "usuario18"
+            }
+          },
+          {
+            "matchesJsonPath": {
+              "expression": "$.pass",
+              "equalTo": "clave-ficticia-18"
+            }
+          }
+        ]
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "jsonBody": {
+          "token": "stub-token-ficticio-123"
+        }
+      }
+    },
+    {
+      "name": "POST /api/login (usuario19)",
+      "priority": 1,
+      "request": {
+        "method": "POST",
+        "urlPath": "/api/login",
+        "bodyPatterns": [
+          {
+            "matchesJsonPath": {
+              "expression": "$.user",
+              "equalTo": "usuario19"
+            }
+          },
+          {
+            "matchesJsonPath": {
+              "expression": "$.pass",
+              "equalTo": "clave-ficticia-19"
+            }
+          }
+        ]
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "jsonBody": {
+          "token": "stub-token-ficticio-123"
+        }
+      }
+    },
+    {
+      "name": "POST /api/login (usuario20)",
+      "priority": 1,
+      "request": {
+        "method": "POST",
+        "urlPath": "/api/login",
+        "bodyPatterns": [
+          {
+            "matchesJsonPath": {
+              "expression": "$.user",
+              "equalTo": "usuario20"
+            }
+          },
+          {
+            "matchesJsonPath": {
+              "expression": "$.pass",
+              "equalTo": "clave-ficticia-20"
+            }
+          }
+        ]
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "jsonBody": {
+          "token": "stub-token-ficticio-123"
+        }
+      }
+    },
+    {
+      "name": "POST /api/login (credenciales fuera de users.csv)",
+      "priority": 5,
+      "request": {
+        "method": "POST",
+        "urlPath": "/api/login"
+      },
+      "response": {
+        "status": 401,
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "jsonBody": {
+          "error": "Credenciales inválidas"
+        }
+      }
+    }
+  ]
+}
